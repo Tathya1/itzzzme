@@ -1,0 +1,21 @@
+{
+  "name": "itzzzme",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Tathya Vaghasia's portfolio: a small city where every building is one of his systems, running",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-latin": "5.3.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.0"
+  }
+}
